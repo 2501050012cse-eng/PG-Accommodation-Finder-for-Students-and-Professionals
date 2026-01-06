@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Register - PG Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar smallbar">
+    <div class="brand">
+      <div class="logo">PG</div>
+      <div><div class="brand-title">PG Accommodation Finder</div></div>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <div class="card auth-card">
+      <h2>Create account</h2>
+      <div class="input-group">
+        <label>Full name</label>
+        <input id="reg-name" />
+      </div>
+      <div class="input-group">
+        <label>Username</label>
+        <input id="reg-user" />
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input id="reg-pass" type="password" />
+      </div>
+      <div style="display:flex;gap:.5rem">
+        <button class="btn" onclick="doRegister()">Register</button>
+        <a href="login.html" class="btn-outline">Sign in</a>
+      </div>
+      <div id="reg-msg" class="muted small" style="margin-top:.6rem"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

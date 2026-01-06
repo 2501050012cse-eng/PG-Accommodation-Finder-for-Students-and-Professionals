@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PG Accommodation Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">PG</div>
+      <div>
+        <div class="brand-title">PG Accommodation Finder</div>
+        <div class="brand-sub">Verified PGs for Students & Professionals</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="post-pg.html" id="nav-postpg">Post PG</a>
+      <a href="admin.html" id="nav-admin">Admin</a>
+      <a href="login.html" id="nav-signin">Sign in</a>
+      <button id="nav-logout" class="btn hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left card">
+        <h1>Find Comfortable, Verified PGs</h1>
+        <p class="muted">Search PGs by budget, facilities and location. Read verified reviews to choose a safe and comfortable stay.</p>
+
+        <form id="search-form" class="search-panel" onsubmit="event.preventDefault(); doSearch();">
+          <div class="row">
+            <input type="text" id="search-location" placeholder="City or locality (e.g., Vijayawada)" />
+            <select id="search-budget">
+              <option value="">Budget (any)</option>
+              <option value="5000">Up to ₹5,000</option>
+              <option value="10000">Up to ₹10,000</option>
+              <option value="20000">Above ₹10,000</option>
+            </select>
+            <button class="btn" type="submit">Search</button>
+          </div>
+
+          <div class="filters">
+            <label class="chip"><input type="checkbox" value="AC" /> AC</label>
+            <label class="chip"><input type="checkbox" value="Wi-Fi" /> Wi-Fi</label>
+            <label class="chip"><input type="checkbox" value="Meals" /> Meals</label>
+            <label class="chip"><input type="checkbox" value="24/7 Security" /> 24/7 Security</label>
+            <label class="chip"><input type="checkbox" value="Female-Friendly" /> Female-Friendly</label>
+          </div>
+        </form>
+      </div>
+
+      <aside class="hero-right card">
+        <h3>Why use PG Finder?</h3>
+        <p class="muted">We verify listings and reviews so you can decide fast and safely.</p>
+        <div class="stats">
+          <div><strong>3,200+</strong><div class="small muted">Verified Listings</div></div>
+          <div><strong>95%</strong><div class="small muted">Verified Owners</div></div>
+          <div><strong>4.6</strong><div class="small muted">Avg Rating</div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="listings-preview">
+      <div class="section-head">
+        <h2>Available PGs</h2>
+        <div class="small muted" id="results-count">Showing 0 results</div>
+      </div>
+      <div id="preview-list" class="list-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © PG Accommodation Finder — Demo | Local (no backend). Use Admin: `admin` / `admin123` after registering if required.
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    // initialize after load
+    initApp();
+    renderPreview();
+  </script>
+</body>
+</html>

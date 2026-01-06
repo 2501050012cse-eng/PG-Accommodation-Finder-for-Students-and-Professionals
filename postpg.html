@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Post PG - PG Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="protectPostPG()">
+  <header class="topbar smallbar">
+    <div class="brand"><div class="logo">PG</div><div><div class="brand-title">PG Finder</div></div></div>
+  </header>
+
+  <main class="container narrow">
+    <div class="card">
+      <h2>Post a PG</h2>
+      <div class="input-group"><label>Hostel Name</label><input id="post-name" /></div>
+      <div class="input-group"><label>Price (₹/mo)</label><input id="post-price" type="number" /></div>
+      <div class="input-group"><label>Type</label><select id="post-type"><option>Budget</option><option>Standard</option><option>Luxury</option></select></div>
+      <div class="input-group"><label>Location</label><input id="post-location" /></div>
+      <div class="input-group"><label>Facilities (comma-separated)</label><input id="post-facilities" placeholder="Wi-Fi, AC, Meals" /></div>
+      <div style="display:flex;gap:.5rem"><button class="btn" onclick="postPG()">Post</button><a href="browse.html" class="btn-outline">Cancel</a></div>
+      <div id="post-msg" class="muted small" style="margin-top:.6rem"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Browse PGs - PG Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuthAndRender();">
+  <header class="topbar">
+    <div class="brand"><div class="logo">PG</div><div><div class="brand-title">PG Finder</div></div></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="post-pg.html" id="nav-postpg2">Post PG</a>
+      <a href="admin.html" id="nav-admin2">Admin</a>
+      <a href="login.html" id="nav-signin2">Sign in</a>
+      <button id="nav-logout2" class="btn hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section-head">
+      <h2>All Listings</h2>
+      <div class="controls">
+        <input id="browse-filter" placeholder="Search name, location or facility" oninput="renderBrowse()" />
+        <select id="browse-budget" onchange="renderBrowse()">
+          <option value="">Budget (any)</option>
+          <option value="5000">Up to ₹5,000</option>
+          <option value="10000">Up to ₹10,000</option>
+          <option value="20000">Above ₹10,000</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="browse-list" class="list-grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>renderBrowse();</script>
+</body>
+</html>
+

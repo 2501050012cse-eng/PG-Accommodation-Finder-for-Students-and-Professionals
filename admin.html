@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard - PG Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="protectAdmin();">
+  <header class="topbar">
+    <div class="brand"><div class="logo">PG</div><div><div class="brand-title">Admin</div></div></div>
+    <nav class="nav"><a href="index.html">Home</a><button id="btn-logout" class="btn">Logout</button></nav>
+  </header>
+
+  <main class="container">
+    <h2>Admin Dashboard</h2>
+    <section class="card">
+      <h3>Manage PGs</h3>
+      <div class="admin-controls">
+        <input id="admin-name" placeholder="Name" />
+        <input id="admin-price" placeholder="Price" type="number" />
+        <select id="admin-type"><option>Budget</option><option>Standard</option><option>Luxury</option></select>
+        <button class="btn" onclick="adminAddPG()">Add PG</button>
+      </div>
+      <div id="admin-list"></div>
+    </section>
+
+    <section class="card" style="margin-top:1rem">
+      <h3>Bookings</h3>
+      <div id="admin-bookings"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

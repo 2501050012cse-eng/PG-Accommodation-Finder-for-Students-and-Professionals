@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign In - PG Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar smallbar">
+    <div class="brand">
+      <div class="logo">PG</div>
+      <div>
+        <div class="brand-title">PG Accommodation Finder</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <div class="card auth-card">
+      <h2>Sign In</h2>
+      <div class="input-group">
+        <label>Username</label>
+        <input id="login-user" />
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input id="login-pass" type="password" />
+      </div>
+      <div style="display:flex;gap:.5rem">
+        <button class="btn" onclick="doLogin()">Sign in</button>
+        <a href="register.html" class="btn-outline">Register</a>
+      </div>
+      <div id="login-msg" class="muted small" style="margin-top:.6rem"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    // attach Enter behavior
+    document.getElementById('login-pass').addEventListener('keyup', function(e){ if(e.key==='Enter') doLogin(); });
+  </script>
+</body>
+</html>
